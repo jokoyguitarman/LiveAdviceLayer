@@ -1,0 +1,26 @@
+{
+  "name": "live-advice-layer",
+  "version": "1.0.0",
+  "description": "Real-time meeting advisor overlay - captures audio, transcribes, and suggests responses",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "electron:build": "vite build && electron-builder",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "openai": "^4.73.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "electron": "^33.2.0",
+    "vite": "^6.0.3",
+    "wait-on": "^8.0.1"
+  }
+}
